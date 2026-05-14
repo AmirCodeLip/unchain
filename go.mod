@@ -8,3 +8,4 @@ require (
 )
 
 require github.com/BurntSushi/toml v1.4.0
+replace github.com/BurntSushi/toml => C:\\Users\\Amirreza\\go\\pkg\\mod\\github.com\\BurntSushi\\toml
